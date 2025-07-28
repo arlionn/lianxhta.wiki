@@ -9,7 +9,7 @@
 
 > **重要提示**：请**不要**下载最新版本的 PicGo 软件，要用下面的版本。
 
-- 坚果云：<https://www.jianguoyun.com/p/DXhBsWkQtKiFCBixj9oD> 
+- 下载：[**右击另存为**](<https://file-lianxh.oss-cn-shenzhen.aliyuncs.com/Software/PicGo-Setup-2.3.0-beta.6.zip>)
   - 版本：PicGo-Setup-2.3.0-beta.4
   - Update: `2021/1/11 10:45`
   - 解压后按提示安装即可。
