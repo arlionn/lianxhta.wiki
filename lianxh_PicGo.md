@@ -37,7 +37,12 @@
 
 ![](https://fig-lianxh.oss-cn-shenzhen.aliyuncs.com/PicGo-上传图片.png)
 
+
+
 ### 4. 其他说明
 
 - 点击左边栏【相册】按钮，可以查看已经上传的图片，并从图片下方的第一个菜单复制图片链接； 
 - 点击【PicGo设置】可设定快捷键和各种参数，较少使用。
+- 图片的 Markdown 语法格式设定：依次点击 【PicGo设置】&rarr;【自定义链接格式】，填入如下两种之一：
+  - `![$fileName]($url)`
+  - `<img src="$url" width="700" alt="$fileName">`
